@@ -17,49 +17,41 @@
 	src: url("../font/GOUDOS.TTF");
 }
 .Base {
-font-family:Arial, sans-serif;
-font-weight:normal;
-font-style:normal;
-font-size:1.0em;
-hyphens:none;
+	font-family: Arial, sans-serif;
+	font-weight: normal;
+	font-style: normal;
+	font-size: 1.0em;
+	hyphens: none;
 }
-
 .head_one {
-font-family:"Goudy Old Style", serif;
-font-weight:bold;
-font-size:2.5em;
-text-align:center;
-line-height:2em;
+	font-family: "Goudy Old Style", serif;
+	font-weight: bold;
+	font-size: 2.5em;
+	text-align: center;
+	line-height: 2em;
+	margin-top: 1em;
 }
-
 .Heading_3 {
-font-weight:normal;
-font-size:1.666667em;
-margin-top:0;
+	font-weight: normal;
+	font-size: 1.666667em;
+	margin-top: 0;
 }
-
 .Body {
-font-family:"Goudy Old Style", serif;
-font-size:1.5em;
-line-height:1em;
-margin-top:1em;
+	font-family: "Goudy Old Style", serif;
+	font-size: 1.5em;
+	line-height: 1em;
+	margin-top: 1em;
 }
-
+.p1 {
+	margin-top: 0;
+}
 body {
-    text-align: center;
+	text-align: center;
 }
-
 h1.Base.head_one {
-    text-align: center;
+	text-align: center;
 }
-
-p.Base.Body {
-    text-align: center;
-    margin-top: 0;
-    margin-bottom: 5px;
-}
-
 img {
-    display: block;
-    margin: 0 auto;
+	display: block;
+	margin: 0 auto;
 }
