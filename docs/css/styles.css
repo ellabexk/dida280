@@ -1,52 +1,84 @@
+/* Fonts */
 @font-face {
 	font-family: Arial;
 	font-style: normal;
 	font-weight: normal;
 	src: url("../font/arial.ttf");
 }
+
 @font-face {
 	font-family: "Goudy Old Style";
 	font-style: normal;
 	font-weight: normal;
 	src: url("../font/GOUDOS.TTF");
 }
-.Base {
-font-family:Arial, sans-serif;
-font-weight:normal;
-font-style:normal;
-font-size:1.0em;
-hyphens:none;
+
+@font-face {
+	font-family: "Goudy Old Style";
+	font-style: normal;
+	font-weight: bold;
+	src: url("../font/GOUDOSB.TTF");
 }
 
-.Body {
-font-family:"Goudy Old Style", serif;
-font-size:1.5em;
-line-height:2em;
-margin-top:1em;
-}
-
+/* Base & Layout */
 body {
-    text-align: center;
+	text-align: center;
+}
+
+.Base {
+	font-family: Arial, sans-serif;
+	font-weight: normal;
+	font-style: normal;
+	font-size: 1.0em;
+	hyphens: none;
+}
+
+.head_one {
+	font-family: "Goudy Old Style", serif;
+	font-weight: bold;
+	font-size: 1.75em;
+	text-align: center;
+	line-height: 1.4;
+	margin-top: 0.75em;
 }
 
 h1.Base.head_one {
-    text-align: center;
+	text-align: center;
+}
+
+.Heading_3 {
+	font-weight: normal;
+	font-size: 1.1em;
+	margin-top: 0.25em;
+}
+
+.Body {
+	font-family: "Goudy Old Style", serif;
+	font-size: 1.1em;
+	line-height: 1.45;
+	margin-top: 0.5em;
+}
+
+.p1 {
+	margin-top: 0;
 }
 
 p.Base.Body {
-    text-align: center;
-    margin-top: 0;
-    margin-bottom: 5px;
+	text-align: center;
+	margin-top: 0;
+	margin-bottom: 5px;
 }
 
 stanza.Base.Body {
-    display: block;
-    text-align: center;
-    margin-top: 0;
-    margin-bottom: 5px;
+	display: block;
+	text-align: center;
+	margin-top: 0;
+	margin-bottom: 5px;
 }
 
 img {
-    display: block;
-    margin: 0 auto;
+	display: block;
+	max-width: 180px;
+	height: auto;
+	margin: 0 auto;
 }
