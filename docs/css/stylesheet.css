@@ -1,28 +1,28 @@
 body {
     background-color: white;
     color: black;
-    font-family: Georgia, serif;
+    font-family: Arial, sans-serif;
 }
 
 h1 {
-    font-family: Georgia, serif;
+    font-family: "Goudy Old Style", serif;
     font-weight: bold;
     color: #8B1E3F;
 }
 
 h2 {
-    font-family: Georgia, serif;
+    font-family: "Goudy Old Style", serif;
     font-weight: normal;
 }
 
 h3 {
-    font-family: Georgia, serif;
+    font-family: "Goudy Old Style", serif;
     font-weight: normal;
 }
 
 a {
     color: #8B1E3F;
-    font-family: Georgia, serif;
+    font-family: Arial, sans-serif;
 }
 
 .navBar {
