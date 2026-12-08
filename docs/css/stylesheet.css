@@ -1,85 +1,58 @@
-@font-face {
-    font-family: Arial;
-    font-style: normal;
-    font-weight: normal;
-    src: url("../font/arial.ttf");
-}
-
-@font-face {
-    font-family: "Goudy Old Style";
-    font-style: normal;
-    font-weight: normal;
-    src: url("../font/GOUDOS.TTF");
-}
 
 body {
-    font-family: "Goudy Old Style", Georgia, serif;
-    color: #1A1A1A;
-    background-color: #F4F4F4;
+    background-color: white;
+    color: black;
+    font-family: Georgia, serif;
 }
 
-h1, h2, h3, .site-brand {
-    font-family: "Goudy Old Style", Georgia, serif;
-    font-weight: 700;
-}
-
-.ui-sans {
-    font-family: Arial, Helvetica, sans-serif;
-    font-weight: 400;
-}
-
-.top-nav {
-    background-color: #FFFFFF;
-    border-bottom: 1px solid #D4D4D4;
-}
-
-.nav-active {
+h1 {
+    font-family: Georgia, serif;
+    font-weight: bold;
     color: #8B1E3F;
-    font-weight: 700;
 }
 
-.nav-inactive {
-    color: #555555;
+h2 {
+    font-family: Georgia, serif;
+    font-weight: normal;
 }
 
-.splash-header {
-    background-color: #181818;
-    color: #FFFFFF;
-    border-bottom: 4px solid #8B1E3F;
+h3 {
+    font-family: Georgia, serif;
+    font-weight: normal;
 }
 
-.splash-sub {
-    color: #CCCCCC;
-    font-style: italic;
+a {
+    color: #8B1E3F;
+    font-family: Georgia, serif;
 }
 
-.splash-btn {
+.navBar {
+    border-bottom: 1px solid #d9d9d9;
+}
+
+.nav-link {
+    color: black;
+}
+
+.nav-link.active {
+    background-color: #d9d9d9;
+}
+
+.splash {
+    border-bottom: 3px solid #d9d9d9;
+}
+
+.about-link {
     background-color: #8B1E3F;
-    color: #FFFFFF;
-    font-family: Arial, Helvetica, sans-serif;
-    font-weight: 700;
-    border: 1px solid #8B1E3F;
-}
-
-.poem-box {
-    background-color: #FFFFFF;
-    border: 1px solid #D4D4D4;
-    box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.08);
+    color: white;
 }
 
 .poem-link {
-    color: #8B1E3F;
-    font-weight: 700;
+    background-color: #8B1E3F;
+    color: white;
 }
 
-.poem-meta {
-    color: #595959;
-    font-style: italic;
-}
-
-.site-footer {
-    background-color: #E6E6E6;
-    color: #222222;
-    border-top: 1px solid #CCCCCC;
-    font-family: Arial, Helvetica, sans-serif;
+.colophon {
+    background-color: #d9d9d9;
+    border-top: 2px solid black;
 }
