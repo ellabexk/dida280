@@ -20,6 +20,17 @@ h3 {
     font-weight: normal;
 }
 
+#poems .col-4 p {
+    font-family: "Goudy Old Style", serif;
+    font-style: italic;
+    font-weight: normal;
+}
+
+.splash p {
+    font-family: "Goudy Old Style", serif;
+    font-weight: normal;
+}
+
 a {
     color: #8B1E3F;
     font-family: Arial, sans-serif;
@@ -35,9 +46,11 @@ a {
 
 .nav-link.active {
     background-color: #d9d9d9;
+    color: black;
 }
 
-.navBar a:hover {
+.navBar a:hover,
+.navBar a:focus {
     background-color: #d9d9d9;
     color: black;
 }
@@ -54,6 +67,26 @@ a {
 .poem-link {
     background-color: #8B1E3F;
     color: white;
+}
+
+main h1 {
+    font-family: "Goudy Old Style", serif;
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #8B1E3F;
+}
+
+main p.poem-text {
+    font-family: "Goudy Old Style", serif;
+    font-size: 1.15em;
+    font-style: italic;
+    font-weight: normal;
+}
+
+main div.poem-text {
+    font-family: "Goudy Old Style", serif;
+    font-size: 1.3em;
+    font-weight: normal;
 }
 
 .colophon {
